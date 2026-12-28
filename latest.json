@@ -1,10 +1,9 @@
 {
-  "version": "2.94.40",
-  "versionCode": 2018031940,
-  "url": "https://github.com/bint1070-mt/receiver-updates/releases/download/v2.94.40/DVBPlayer-2.94.40-platform.apk",
-  "notes": "نسخة DVB 2.94.40 مع إصلاح تثبيت القنوات من الإنترنت والفلاشة والبحث وإعدادات DiSEqC وقائمة ملفات قنوات من GitHub",
-  "published_at": "2026-12-28T12:07:00Z",
-  "id": 3,
+  "version": "2.94.41",
+  "versionCode": 2018031941,
+  "url": "https://github.com/bint1070-mt/receiver-updates/releases/download/v2.94.41/DVBPlayer-2.94.41-platform.apk",
+  "notes": "إصلاح الإنفو بار: الشريط رجع لحجمه الأصلي، الترتيب ٣ صفوف × ٣ أعمدة، والخط موحّد عريض، وإصلاح الترجمة في نسخة الجمهور",
+  "published_at": "2026-12-28T21:51:31Z",
+  "id": 4,
   "structure": "dvb.db",
-  "comment": "اختيار ملف القنوات من قائمة"
-}
+  "comment": "v2.94.41"
